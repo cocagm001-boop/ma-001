@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<stringresources>
+    <strings>
+<string id="TRY_AGAIN">
+    <en>Try Again</en>
+    <tr>Tekrar Dene</tr>
+    <ru>Попробуйте снова</ru>
+</string>
+
+<string id="LEVEL_COMPLETE">
+    <en>LEVEL COMPLETE!</en>
+    <tr>Bölüm Tamamlandı!</tr>
+    <ru>Уровень пройден!</ru>
+</string>
+
+<string id="LEVEL_1">
+    <en>LEVEL 1</en>
+    <tr>Bölüm 1</tr>
+    <ru>Уровень 1</ru>
+</string>
+
+<string id="GREAT_JOB">
+    <en>Great job!</en>
+    <tr>Harika iş!</tr>
+    <ru>Отличная работа!</ru>
+</string>
+<string id="VIDEO_AD">
+    <en>Hint</en>
+    <tr>İpucu</tr>
+    <ru>Совет</ru>
+</string>
+        <string id="TAP_TO_PLAY">
+            <en>Tap to Start</en>
+            <tr>Başlamak için dokun</tr>
+            <ru>Нажмите, чтобы начать</ru>
+        </string>
+
+        <string id="SETTINGS">
+            <en>Settings</en>
+            <tr>Ayarlar</tr>
+            <ru>НАСТРОЙКИ</ru>
+        </string>
+
+        <string id="HOME">
+            <en>Home</en>
+            <tr>Ana Sayfa</tr>
+            <ru>Домой</ru>
+        </string>
+
+        <string id="RESTART">
+            <en>Restart</en>
+            <tr>Yeniden Başlat</tr>
+            <ru>ПЕРЕЗАПУСТИТЬ</ru>
+        </string>
+
+        <string id="LANGUAGE">
+            <en>ENGLISH</en>
+            <tr>TÜRKÇE</tr>
+            <ru>Русский</ru>
+        </string>
+
+        <string id="PLAY">
+            <en>PLAY</en>
+            <tr>OYNA</tr>
+            <ru>ИГРАТЬ</ru>
+        </string>
+
+        <string id="LEVEL">
+            <en>LEVEL </en>
+            <tr>SEVİYE </tr>
+            <ru>УРОВЕНЬ </ru>
+        </string>
+
+        <string id="ARROWS">
+            <en>ARROWS</en>
+            <tr>OKLAR</tr>
+            <ru>СТРЕЛКИ</ru>
+        </string>
+
+        <string id="THEME_DARK">
+            <en>DARK</en>
+            <tr>KOYU</tr>
+            <ru>ТЁМНАЯ</ru>
+        </string>
+
+        <string id="THEME_LIGHT">
+            <en>LIGHT</en>
+            <tr>AÇIK</tr>
+            <ru>СВЕТЛАЯ</ru>
+        </string>
+
+        <string id="DIFFICULTY_2">
+            <en>HARD</en>
+            <tr>ZOR</tr>
+            <ru>СЛОЖНО</ru>
+        </string>
+
+        <string id="DIFFICULTY_3">
+            <en>SUPER HARD</en>
+            <tr>ÇOK ZOR</tr>
+            <ru>ОЧЕНЬ СЛОЖНО</ru>
+        </string>
+
+        <string id="WATCH">
+            <en>Watch AD</en>
+            <tr>Reklam izle</tr>
+            <ru>Смотреть рекламу</ru>
+        </string>
+
+        <string id="HINT">
+            <en>HINT</en>
+            <tr>İPUCU</tr>
+            <ru>ПОДСКАЗКА</ru>
+        </string>
+
+        <string id="REVIVE">
+            <en>PLAY ON</en>
+            <tr>DEVAM ET</tr>
+            <ru>ПРОДОЛЖИТЬ</ru>
+        </string>
+
+        <string id="YES">
+            <en>YES</en>
+            <tr>EVET</tr>
+            <ru>ДА</ru>
+        </string>
+
+        <string id="NO">
+            <en>NO</en>
+            <tr>HAYIR</tr>
+            <ru>НЕТ</ru>
+        </string>
+
+        <string id="MENU">
+            <en>MENU</en>
+            <tr>MENÜ</tr>
+            <ru>МЕНЮ</ru>
+        </string>
+
+        <string id="PAUSE_TITLE">
+            <en>PAUSE</en>
+            <tr>DURAKLAT</tr>
+            <ru>ПАУЗА</ru>
+        </string>
+
+        <string id="EXIT_TITLE">
+            <en>QUIT?</en>
+            <tr>ÇIKIŞ?</tr>
+            <ru>ВЫЙТИ?</ru>
+        </string>
+
+        <string id="EXIT_TEXT">
+            <en>You will lose\nyour progress!</en>
+            <tr>İlerlemeniz\nkaybolacak!</tr>
+            <ru>Вы потеряете\nпрогресс!</ru>
+        </string>
+
+        <string id="RESTART_TITLE">
+            <en>RESTART LEVEL?</en>
+            <tr>SEVİYEYİ YENİDEN BAŞLAT?</tr>
+            <ru>ПЕРЕЗАПУСТИТЬ УРОВЕНЬ?</ru>
+        </string>
+
+        <string id="REVIVE_TITLE">
+            <en>Continue?</en>
+            <tr>Devam?</tr>
+            <ru>Продолжить?</ru>
+        </string>
+
+        <string id="REVIVE_TEXT">
+            <en>Refill your lives to\nkeep playing!</en>
+            <tr>Yaşamlarınızı doldurun\ndevam etmek için!</tr>
+            <ru>Восполните жизни,\nчтобы продолжить!</ru>
+        </string>
+
+        <string id="LEVEL_FAILED_TITLE">
+            <en>Level Failed</en>
+            <tr>Seviye Başarısız</tr>
+            <ru>Уровень Провален</ru>
+        </string>
+
+        <string id="LEVEL_FAILED_TEXT">
+            <en>You lost all your lives\nTry again!</en>
+            <tr>Tüm yaşamlarınızı kaybettiniz\nTekrar deneyin!</tr>
+            <ru>Вы потеряли все жизни\nПопробуйте снова!</ru>
+        </string>
+
+        <string id="CONTINUE">
+            <en>CONTINUE</en>
+            <tr>DEVAM</tr>
+            <ru>ПРОДОЛЖИТЬ</ru>
+        </string>
+
+        <string id="LOCKED">
+            <en>LOCKED</en>
+            <tr>KİLİTLİ</tr>
+            <ru>ЗАКРЫТО</ru>
+        </string>
+
+        <string id="CHALLENGE">
+            <en>CHALLENGE</en>
+            <tr>MÜCADELE</tr>
+            <ru>ИСПЫТАНИЕ</ru>
+        </string>
+
+        <string id="CHALLENGE_TITLE">
+            <en>CHALLENGE STREAK</en>
+            <tr>MÜCADELE SERİSİ</tr>
+            <ru>СЕРИЯ ИСПЫТАНИЙ</ru>
+        </string>
+
+        <string id="CHALLENGE_TEXT">
+            <en>Play a new challenge every day\nto increase your streak!</en>
+            <tr>Her gün yeni bir mücadele oynayın\nserinizi artırmak için!</tr>
+            <ru>Проходите новое испытание каждый день,\nчтобы увеличить серию</ru>
+        </string>
+
+        <string id="CELEBRATION_1_1">
+            <en>AWESOME!</en>
+            <tr>HARİKA!</tr>
+            <ru>ОТЛИЧНО!</ru>
+        </string>
+
+        <string id="CELEBRATION_1_2">
+            <en>Amazing!</en>
+            <tr>İnanılmaz!</tr>
+            <ru>ПОТРЯСАЮЩЕ!</ru>
+        </string>
+
+        <string id="CELEBRATION_1_3">
+            <en>Great!</en>
+            <tr>Harika!</tr>
+            <ru>ЗДОРОВО!</ru>
+        </string>
+
+        <string id="CELEBRATION_2_1">
+            <en>Perfect!</en>
+            <tr>Mükemmel!</tr>
+            <ru>ИДЕАЛЬНО!</ru>
+        </string>
+
+        <string id="CELEBRATION_2_2">
+            <en>Fantastic!</en>
+            <tr>Fantastik!</tr>
+            <ru>ФАНТАСТИЧЕСКИ!</ru>
+        </string>
+
+        <string id="CELEBRATION_2_3">
+            <en>Genius!</en>
+            <tr>Dahi!</tr>
+            <ru>ГЕНИАЛЬНО!</ru>
+        </string>
+
+        <string id="CELEBRATION_3_1">
+            <en>Legendary!</en>
+            <tr>Efsanevi!</tr>
+            <ru>ЛЕГЕНДАРНО!</ru>
+        </string>
+
+        <string id="CELEBRATION_3_2">
+            <en>Excellent!</en>
+            <tr>Üstün!</tr>
+            <ru>ОТЛИЧНО!</ru>
+        </string>
+
+        <string id="CELEBRATION_3_3">
+            <en>Brilliant!</en>
+            <tr>Parlak!</tr>
+            <ru>БЛЕСТЯЩЕ!</ru>
+        </string>
+
+        <string id="QUIT">
+            <en>QUIT</en>
+            <tr>ÇIK</tr>
+            <ru>ВЫХОД</ru>
+        </string>
+
+        <string id="TUTORIAL_ARROW">
+            <en>TAP ARROWS THAT AREN'T\nBLOCKED BY ANYTHING</en>
+            <tr>ENGELLENMEMİŞ OKLARA DOKUN</tr>
+            <ru>НАЖИМАЙТЕ НА СТРЕЛКИ,\nКОТОРЫЕ НЕ ЗАБЛОКИРОВАНЫ</ru>
+        </string>
+
+        <string id="TUTORIAL_MOBILE">
+            <en>Pinch the screen\nto zoom in</en>
+            <tr>Ekranı sıkıştır\n yakınlaştırmak için</tr>
+            <ru>Сведите пальцы\nчтобы приблизить</ru>
+        </string>
+
+        <string id="TUTORIAL_DESKTOP">
+            <en>Use the scrolling wheel\nto zoom in</en>
+            <tr>Kaydırma tekerleğini kullan\n yakınlaştırmak için</tr>
+            <ru>Используйте колесо мыши\nдля масштабирования</ru>
+        </string>
+
+        <string id="READY">
+            <en>READY!</en>
+            <tr>HAZIR!</tr>
+            <ru>ГОТОВ!</ru>
+        </string>
+
+    </strings>
+</stringresources>
